@@ -28,7 +28,7 @@ zopfli = "0.8.4"
 
 [dev-dependencies]
 assert_cmd = "2.2.1"
-flate2 = "1.1.9"
+flate2 = "1.1.11"
 predicates = "3.1.4"
 tempfile = "3.27.0"
 
