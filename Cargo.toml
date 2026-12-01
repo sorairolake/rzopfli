@@ -24,7 +24,7 @@ clap_complete_nushell = "4.6.0"
 log = "0.4.29"
 simplelog = "0.12.2"
 sysexits = "0.13.0"
-zopfli = "0.8.3"
+zopfli = "0.8.4"
 
 [dev-dependencies]
 assert_cmd = "2.2.1"
