@@ -6,7 +6,7 @@
 :github-url: https://github.com
 :project-url: {github-url}/sorairolake/rzopfli
 :shields-url: https://img.shields.io
-:ci-badge: {shields-url}/github/actions/workflow/status/sorairolake/rzopfli/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
+:ci-badge: {shields-url}/github/actions/workflow/status/sorairolake/rzopfli/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
 :ci-url: {project-url}/actions?query=branch%3Adevelop+workflow%3ACI++
 :version-badge: {shields-url}/crates/v/rzopfli?style=for-the-badge&logo=rust
 :version-url: https://crates.io/crates/rzopfli
